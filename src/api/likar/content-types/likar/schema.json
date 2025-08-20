@@ -1,0 +1,62 @@
+{
+  "kind": "collectionType",
+  "collectionName": "likars",
+  "info": {
+    "singularName": "likar",
+    "pluralName": "likars",
+    "displayName": "likar"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "name"
+    },
+    "photo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "position": {
+      "type": "string"
+    },
+    "department": {
+      "type": "string"
+    },
+    "qualification": {
+      "type": "string"
+    },
+    "education": {
+      "type": "string"
+    },
+    "adress": {
+      "type": "string"
+    },
+    "schedule": {
+      "type": "string"
+    },
+    "acceptsDeclarations": {
+      "type": "string"
+    },
+    "cabinet": {
+      "type": "string"
+    },
+    "showInSlider": {
+      "type": "boolean"
+    },
+    "addLikar": {
+      "type": "boolean"
+    }
+  }
+}

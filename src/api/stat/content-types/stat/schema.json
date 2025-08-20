@@ -1,0 +1,33 @@
+{
+  "kind": "singleType",
+  "collectionName": "stats",
+  "info": {
+    "singularName": "stat",
+    "pluralName": "stats",
+    "displayName": "Stat"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "deps": {
+      "type": "integer"
+    },
+    "doctors": {
+      "type": "integer"
+    },
+    "vtruchan": {
+      "type": "integer"
+    },
+    "decl": {
+      "type": "integer"
+    },
+    "dosl": {
+      "type": "integer"
+    },
+    "cons": {
+      "type": "integer"
+    }
+  }
+}

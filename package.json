@@ -1,0 +1,56 @@
+{
+  "name": "my-strapi-project",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Strapi application",
+  "scripts": {
+    "build": "strapi build",
+    "console": "strapi console",
+    "deploy": "strapi deploy",
+    "dev": "strapi develop",
+    "develop": "strapi develop",
+    "seed:example": "node ./scripts/seed.js",
+    "start": "strapi start",
+    "strapi": "strapi",
+    "upgrade": "npx @strapi/upgrade latest",
+    "upgrade:dry": "npx @strapi/upgrade latest --dry"
+  },
+  "dependencies": {
+    "@strapi/plugin-cloud": "5.14.0",
+    "@strapi/plugin-users-permissions": "5.14.0",
+    "@strapi/strapi": "5.14.0",
+    "better-sqlite3": "11.3.0",
+    "fs-extra": "^10.0.0",
+    "mime-types": "^2.1.27",
+    "pg": "^8.16.2",
+    "pg-connection-string": "^2.9.1",
+    "pg-int8": "^1.0.1",
+    "pg-pool": "^3.10.1",
+    "pg-protocol": "^1.10.2",
+    "pg-types": "^4.0.2",
+    "pgpass": "^1.0.5",
+    "postgres-array": "^3.0.4",
+    "postgres-bytea": "^3.0.0",
+    "postgres-date": "^2.1.0",
+    "postgres-interval": "^4.0.2",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-router-dom": "^6.0.0",
+    "split2": "^4.2.0",
+    "styled-components": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=18.0.0 <=22.x.x",
+    "npm": ">=6.0.0"
+  },
+  "strapi": {
+    "uuid": "5ee18ab5-9d34-4d0a-89dd-9c45a400ea90",
+    "installId": "cd8046e4fb2d2e733612666ea3075e8422fd4410d0483d2b9356a81bd27223c7"
+  }
+}

@@ -1,0 +1,47 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+
+# Logs
+logs/
+*.log
+
+# Local env
+.env
+.env.*.local
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Build / temporary
+.build/
+.build-*
+.cache/
+.tmp/
+dist/
+build/
+
+# Strapi / SQLite database and uploads (DO NOT commit production db/uploads)
+data/
+tmp/
+*.db
+public/uploads/
+public/uploads/**
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+Thumbs.db
+desktop.ini
+
+# Misc
+.secret
+backups

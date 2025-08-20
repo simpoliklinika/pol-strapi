@@ -1,0 +1,25 @@
+{
+  "kind": "singleType",
+  "collectionName": "rozklad_likarivs",
+  "info": {
+    "singularName": "rozklad-likariv",
+    "pluralName": "rozklad-likarivs",
+    "displayName": "Розклад Лікарів"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "schedule": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

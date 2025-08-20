@@ -1,0 +1,25 @@
+{
+  "kind": "singleType",
+  "collectionName": "prava_ta_obov_yazkis",
+  "info": {
+    "singularName": "prava-ta-obov-yazki",
+    "pluralName": "prava-ta-obov-yazkis",
+    "displayName": "Права та обовʼязки"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "prava": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

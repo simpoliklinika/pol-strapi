@@ -1,0 +1,25 @@
+{
+  "kind": "collectionType",
+  "collectionName": "golovna_fotos",
+  "info": {
+    "singularName": "golovna-foto",
+    "pluralName": "golovna-fotos",
+    "displayName": "Головна фото"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "photo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

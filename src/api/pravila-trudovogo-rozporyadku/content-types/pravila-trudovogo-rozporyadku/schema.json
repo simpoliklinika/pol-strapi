@@ -1,0 +1,25 @@
+{
+  "kind": "singleType",
+  "collectionName": "pravila_trudovogo_rozporyadkus",
+  "info": {
+    "singularName": "pravila-trudovogo-rozporyadku",
+    "pluralName": "pravila-trudovogo-rozporyadkus",
+    "displayName": "Правила Трудового Розпорядку"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "prava": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}
